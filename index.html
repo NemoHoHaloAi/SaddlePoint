@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#eee6d8">
+<meta name="description" content="SADDLE POINT 鞍点日报｜2026年12月23日第001期">
+<title>SADDLE POINT · 鞍点日报｜2026.12.23</title>
+<style>
+:root{
+  --paper:#f3ecdf;--paper-light:#faf6ee;--paper-deep:#e7ddcd;--ink:#211f1b;
+  --muted:#756d60;--line:#c9bead;--line-dark:#62594d;--red:#8c3029;
+  --red-soft:#ead8d1;--green:#536d58;--green-soft:#e0e7dc;--gold:#a27a3e;
+  --gold-soft:#eee3cf;--serif:Georgia,"Times New Roman","Noto Serif SC","Songti SC",SimSun,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --shadow:0 18px 55px rgba(57,45,29,.11);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#e7dfd2;color:var(--ink);font-family:var(--sans);line-height:1.65}
+a{color:inherit}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.page-shell{width:min(1440px,calc(100% - 42px));margin:26px auto 60px;background:var(--paper);box-shadow:var(--shadow);border:1px solid rgba(96,81,61,.18);overflow:hidden}
+.page-pad{padding-left:clamp(22px,5.4vw,82px);padding-right:clamp(22px,5.4vw,82px)}
+.masthead{padding-top:24px}
+.utility-line{display:flex;justify-content:space-between;gap:16px;align-items:center;padding-bottom:10px;border-bottom:1px solid var(--line-dark);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.utility-line strong{color:var(--ink);font-weight:700}
+.brand-row{display:grid;grid-template-columns:1fr auto;align-items:end;gap:24px;padding:22px 0 17px;border-bottom:4px double var(--line-dark)}
+.brand-lockup{display:flex;align-items:flex-end;gap:18px;min-width:0}
+.brand-cn{font-family:var(--serif);font-size:clamp(62px,9vw,116px);line-height:.78;font-weight:700;letter-spacing:-.11em}
+.brand-en{padding-bottom:5px}
+.brand-en strong{display:block;font-family:var(--serif);font-size:clamp(19px,2.4vw,31px);letter-spacing:.08em;line-height:1}
+.brand-en span{display:block;margin-top:8px;color:var(--muted);font-size:9px;letter-spacing:.2em}
+.issue-stamp{text-align:right;padding-bottom:4px}
+.issue-stamp .edition{font-family:var(--serif);font-size:13px;letter-spacing:.08em}
+.issue-stamp .date{display:block;margin-top:4px;color:var(--red);font-family:var(--serif);font-size:18px}
+.tagline-row{display:flex;justify-content:space-between;gap:18px;padding:10px 0 14px;border-bottom:1px solid var(--line);color:var(--muted);font-size:10px;letter-spacing:.14em}
+.tagline-row strong{color:var(--ink);font-weight:600}
+.nav-strip{display:flex;gap:22px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--line);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.nav-strip a{text-decoration:none;color:var(--muted)}
+.nav-strip a:hover{color:var(--red)}
+.cover{padding-top:32px;padding-bottom:30px}
+.cover-topline,.section-kicker,.mini-kicker{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+.cover-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(360px,.98fr);gap:clamp(24px,4vw,58px);align-items:center;margin-top:12px}
+.cover-copy{padding:4px 0 8px}
+.cover-label{display:flex;align-items:center;gap:10px;color:var(--red);font-size:10px;letter-spacing:.17em;font-weight:700}
+.cover-label:before{content:"";width:34px;height:1px;background:var(--red)}
+.cover-title{margin:20px 0 15px;max-width:720px;font-family:var(--serif);font-size:clamp(48px,7.1vw,100px);line-height:.99;letter-spacing:-.065em;font-weight:700}
+.cover-title em{font-style:normal;color:var(--red)}
+.cover-deck{max-width:590px;margin:0;color:#514a40;font-family:var(--serif);font-size:clamp(16px,1.65vw,21px);line-height:1.65}
+.cover-meta{display:flex;flex-wrap:wrap;gap:8px 15px;margin-top:20px;color:var(--muted);font-size:11px}
+.cover-meta span+span:before{content:"/";margin-right:15px;color:var(--line-dark)}
+.cover-art-wrap{position:relative;min-height:440px;background:#262420;overflow:hidden}
+.cover-art-wrap:after{content:"";position:absolute;inset:14px;border:1px solid rgba(245,235,216,.3);pointer-events:none}
+.cover-art-wrap .art-svg{width:100%;height:100%;min-height:440px;display:block}
+.cover-art-caption{display:flex;justify-content:space-between;gap:12px;margin-top:8px;color:var(--muted);font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.cover-bottom{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;margin-top:20px;padding:15px 0;border-top:1px solid var(--line-dark);border-bottom:1px solid var(--line-dark)}
+.cover-bottom p{max-width:760px;margin:0;color:#4d473e;font-family:var(--serif);font-size:14px}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:9px 13px;border:1px solid var(--line-dark);background:transparent;color:var(--ink);text-decoration:none;font-size:10px;letter-spacing:.08em;transition:.18s ease}
+.button:hover{background:var(--ink);color:var(--paper-light)}
+.button.primary{background:var(--red);border-color:var(--red);color:#fff8ee}
+.button.primary:hover{background:#6e241f}
+.issue-intro{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;padding-top:24px;padding-bottom:28px;border-bottom:1px solid var(--line-dark)}
+.editor-letter{padding-right:28px;border-right:1px solid var(--line)}
+.editor-letter h2,.issue-facts h2{margin:4px 0 8px;font-family:var(--serif);font-size:24px;line-height:1.2}
+.editor-letter p{margin:0;color:#514b42;font-family:var(--serif);font-size:15px;line-height:1.8}
+.issue-facts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 20px;align-content:center}
+.fact{padding-bottom:9px;border-bottom:1px solid var(--line)}
+.fact strong{display:block;font-family:var(--serif);font-size:31px;line-height:1.1}
+.fact span{display:block;margin-top:4px;color:var(--muted);font-size:9px;letter-spacing:.14em;text-transform:uppercase}
+.section-nav{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:28px 0 34px;border-top:1px solid var(--line-dark);border-bottom:1px solid var(--line-dark)}
+.section-nav a{padding:13px 12px 14px;text-decoration:none;border-right:1px solid var(--line)}
+.section-nav a:last-child{border-right:0}
+.section-nav b{display:block;font-family:var(--serif);font-size:22px;color:var(--red);font-weight:400}
+.section-nav span{display:block;margin-top:3px;font-size:9px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.section-nav a:hover{background:var(--paper-deep)}
+.reading-tools{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:26px}
+.tools-left,.tools-right{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.search{width:min(270px,55vw);padding:9px 11px;border:1px solid var(--line);background:var(--paper-light);color:var(--ink);outline:none;font-size:11px}
+.search:focus,.filter:focus{border-color:var(--red)}
+.filter{padding:9px 26px 9px 10px;border:1px solid var(--line);background:var(--paper-light);color:var(--ink);font-size:11px}
+.tool-btn{padding:9px 12px;border:1px solid var(--line-dark);background:transparent;color:var(--ink);font-size:10px;letter-spacing:.06em}
+.tool-btn:hover{background:var(--ink);color:var(--paper-light)}
+.progress-panel{padding:12px 15px;margin-bottom:32px;background:var(--paper-deep)}
+.progress-top{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:10px;letter-spacing:.06em}
+.progress-track{height:4px;margin-top:9px;background:#d3c8b7}
+.progress-fill{width:0;height:100%;background:var(--green);transition:width .2s ease}
+.section-block{padding-top:8px;margin:0 0 50px;scroll-margin-top:20px}
+.section-heading{display:grid;grid-template-columns:auto 1fr auto;align-items:end;gap:16px;padding-bottom:10px;border-bottom:3px double var(--line-dark);margin-bottom:20px}
+.section-no{font-family:var(--serif);font-size:40px;line-height:.9;color:var(--red)}
+.section-heading h2{margin:0;font-family:var(--serif);font-size:clamp(26px,3vw,38px);line-height:1.1}
+.section-heading p{margin:5px 0 0;color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.section-count{color:var(--muted);font-family:var(--serif);font-size:13px}
+.article-card{min-width:0;position:relative;padding:0 0 22px;border-bottom:1px solid var(--line);break-inside:avoid}
+.article-card.is-hidden{display:none!important}
+.article-art{position:relative;overflow:hidden;background:var(--paper-deep);margin-bottom:14px;min-height:180px}
+.article-art .art-svg{display:block;width:100%;height:100%;min-height:180px}
+.article-art.tall,.article-art.tall .art-svg{min-height:300px}
+.article-art.wide,.article-art.wide .art-svg{min-height:245px}
+.article-headline-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
+.article-number{font-family:var(--serif);font-size:12px;color:var(--muted);letter-spacing:.1em}
+.lane-pill{display:inline-block;padding:3px 7px;border:1px solid var(--green);color:var(--green);font-size:9px;letter-spacing:.06em}
+.lane-pill.discovery{border-color:var(--gold);color:#87632e}
+.article-title{margin:0 0 9px;font-family:var(--serif);font-size:clamp(21px,2.25vw,29px);line-height:1.27;letter-spacing:-.025em}
+.article-summary{margin:0;color:#514b42;font-family:var(--serif);font-size:14px;line-height:1.75}
+.article-meta{display:flex;flex-wrap:wrap;gap:5px 12px;margin-top:13px;color:var(--muted);font-size:10px}
+.article-meta strong{color:#514b42;font-weight:600}
+.article-source-line{margin-top:8px;padding-top:8px;border-top:1px dotted var(--line);color:var(--muted);font-size:10px;line-height:1.6}
+.article-source-line a{color:var(--red);text-decoration:none;border-bottom:1px solid rgba(140,48,41,.35)}
+.article-source-line a:hover{border-bottom-color:var(--red)}
+.article-details{margin-top:13px;border-top:1px solid var(--line)}
+.article-details summary{padding:10px 0 2px;color:var(--red);font-size:10px;letter-spacing:.08em;cursor:pointer;list-style:none}
+.article-details summary::-webkit-details-marker{display:none}
+.article-details summary:after{content:"＋";float:right;font-size:14px}
+.article-details[open] summary:after{content:"－"}
+.detail-content{padding:8px 0 2px;color:#4c463d;font-size:12px;line-height:1.75}
+.detail-content h4{margin:12px 0 5px;color:var(--ink);font-family:var(--serif);font-size:15px}
+.detail-content p{margin:5px 0}
+.detail-content ul{margin:5px 0 10px;padding-left:19px}
+.detail-content li{margin:4px 0}
+.why-box{padding:10px 13px;background:var(--green-soft);border-left:2px solid var(--green)}
+.quality-box{padding:9px 12px;background:rgba(140,48,41,.055);border-left:2px solid var(--red)}
+.article-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:13px}
+.action-btn{padding:6px 9px;border:1px solid var(--line);background:transparent;color:var(--muted);font-size:10px}
+.action-btn.active{background:var(--green-soft);border-color:var(--green);color:#34503b}
+.rating-select,.reason-select{max-width:155px;padding:6px 7px;border:1px solid var(--line);background:var(--paper-light);color:var(--muted);font-size:10px}
+.briefing-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}
+.briefing-feature{display:block}
+.briefing-feature .article-art{min-height:260px}
+.briefing-side{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.briefing-side .article-card{padding-top:0}
+.ideas-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px}
+.ideas-grid .article-card:first-child .article-art{min-height:250px}
+.ideas-grid .article-card:last-child{padding:22px;background:#e9dfcf;border:0}
+.discovery-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.discovery-grid .article-art{min-height:245px}
+.open-feature{padding:22px;background:#e7dfd1;border-top:1px solid var(--line-dark);border-bottom:1px solid var(--line-dark)}
+.open-feature .article-card{display:grid;grid-template-columns:.9fr 1.1fr;column-gap:30px;align-items:start;border:0;padding:0}
+.open-feature .article-art{grid-column:1;grid-row:1 / span 8;margin:0;min-height:280px}
+.open-feature .article-art .art-svg{min-height:280px}
+.open-feature .article-headline-row,.open-feature .article-title,.open-feature .article-summary,.open-feature .article-meta,.open-feature .article-source-line,.open-feature .article-details,.open-feature .article-actions{grid-column:2}
+.contents-empty{display:none;padding:25px;text-align:center;color:var(--muted);border:1px dashed var(--line);font-family:var(--serif)}
+.endnote{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:56px;padding:22px 0;border-top:4px double var(--line-dark)}
+.endnote h3{margin:0 0 8px;font-family:var(--serif);font-size:19px}
+.endnote p{margin:0;color:var(--muted);font-size:11px;line-height:1.8}
+.footer{padding:22px 0 30px;border-top:1px solid var(--line-dark)}
+.footer-top{display:flex;justify-content:space-between;align-items:end;gap:18px}
+.footer-mark{font-family:var(--serif);font-size:28px;letter-spacing:.06em}
+.footer-meta{color:var(--muted);font-size:9px;letter-spacing:.13em;text-align:right}
+.footer-bottom{display:flex;justify-content:space-between;gap:15px;margin-top:14px;padding-top:10px;border-top:1px solid var(--line);color:var(--muted);font-size:9px}
+.cover-read,.article-read{white-space:nowrap}
+.no-results{display:none;padding:25px;text-align:center;color:var(--muted);font-family:var(--serif)}
+@media(max-width:900px){
+ .page-shell{width:min(100% - 20px,760px);margin:10px auto 30px}
+ .cover-grid{grid-template-columns:1fr}
+ .cover-art-wrap,.cover-art-wrap .art-svg{min-height:340px}
+ .issue-intro{grid-template-columns:1fr}
+ .editor-letter{padding-right:0;padding-bottom:18px;border-right:0;border-bottom:1px solid var(--line)}
+ .briefing-grid,.ideas-grid{grid-template-columns:1fr}
+ .briefing-feature{grid-template-columns:1fr 1fr}
+ .briefing-side{grid-template-columns:1fr 1fr}
+}
+@media(max-width:620px){
+ .page-shell{width:100%;margin:0;border:0}
+ .page-pad{padding-left:18px;padding-right:18px}
+ .brand-row{grid-template-columns:1fr;gap:12px}
+ .brand-lockup{align-items:center}
+ .brand-cn{font-size:70px}
+ .issue-stamp{text-align:left;display:flex;gap:12px;align-items:center}
+ .tagline-row{font-size:8px;letter-spacing:.07em}
+ .nav-strip{gap:14px;font-size:9px}
+ .cover{padding-top:23px}
+ .cover-title{font-size:clamp(48px,14vw,72px)}
+ .cover-art-wrap,.cover-art-wrap .art-svg{min-height:270px}
+ .cover-bottom{grid-template-columns:1fr}
+ .section-nav{grid-template-columns:repeat(2,1fr)}
+ .section-nav a:nth-child(2){border-right:0}
+ .section-nav a:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .reading-tools{align-items:stretch}
+ .tools-left,.tools-right{width:100%}
+ .search{flex:1;width:auto}
+ .section-heading{grid-template-columns:auto 1fr}
+ .section-count{grid-column:2}
+ .briefing-feature,.briefing-side,.discovery-grid{grid-template-columns:1fr}
+ .briefing-feature .article-art{grid-row:auto}
+ .ideas-grid{gap:18px}
+ .open-feature{padding:14px}
+ .open-feature .article-card{display:block}
+ .open-feature .article-art{min-height:210px;margin-bottom:14px}
+ .open-feature .article-art .art-svg{min-height:210px}
+ .endnote{grid-template-columns:1fr}
+ .footer-top,.footer-bottom{align-items:flex-start;flex-direction:column}
+ .footer-meta{text-align:left}
+}
+@media print{
+ body{background:#fff}
+ .page-shell{width:100%;margin:0;border:0;box-shadow:none}
+ .reading-tools,.progress-panel,.article-actions,.nav-strip,.demo-banner{display:none!important}
+ .article-card.is-hidden{display:block!important}
+ .article-details{display:block}
+ .article-details>*{display:block!important}
+ a{text-decoration:none}
+ .cover-art-wrap,.article-art{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .section-block{break-before:auto}
+}
+</style>
+</head>
+<body>
+<div class="page-shell">
+  <header class="masthead page-pad">
+    <div class="utility-line">
+      <span><strong>SADDLE POINT</strong> &nbsp; INDEPENDENT JOURNAL</span>
+      <span>VOL. <b id="volumeNo">001</b> &nbsp; / &nbsp; DAILY EDITION</span>
+    </div>
+    <div class="brand-row">
+      <div class="brand-lockup">
+        <div class="brand-cn">鞍点</div>
+        <div class="brand-en">
+          <strong>SADDLE<br>POINT</strong>
+          <span>TECHNOLOGY · IDEAS · DISCOVERY</span>
+        </div>
+      </div>
+      <div class="issue-stamp">
+        <div class="edition">THE DAILY JOURNAL</div>
+        <span class="date" id="issueDate">23 DEC 2026</span>
+      </div>
+    </div>
+    <div class="tagline-row">
+      <span>在已知与未知之间，寻找值得思考的内容。</span>
+      <strong>READ WIDELY. THINK DEEPLY.</strong>
+    </div>
+    <nav class="nav-strip" aria-label="版面导航">
+      <a href="#industry">02 / INDUSTRY</a>
+      <a href="#ideas">03 / IDEAS</a>
+      <a href="#discovery">04 / DISCOVERY</a>
+      <a href="#open">05 / BEYOND</a>
+    </nav>
+  </header>
+
+  <section class="cover page-pad" id="coverSection">
+    <div class="cover-topline">THE COVER STORY &nbsp; / &nbsp; 01</div>
+    <div class="cover-grid">
+      <div class="cover-copy" id="coverCopy"></div>
+      <div>
+        <div class="cover-art-wrap" id="coverArt"></div>
+        <div class="cover-art-caption"><span>FIG. 01 — THE NEW RESEARCH LOOP</span><span>SADDLE POINT VISUAL DESK</span></div>
+      </div>
+    </div>
+    <div class="cover-bottom">
+      <p id="coverNote"></p>
+      <div id="coverActions"></div>
+    </div>
+    <div id="coverDetail"></div>
+  </section>
+
+  <section class="issue-intro page-pad">
+    <div class="editor-letter">
+      <div class="mini-kicker">A NOTE FROM THE EDITOR</div>
+      <h2>本期导读</h2>
+      <p id="editorNote"></p>
+    </div>
+    <div class="issue-facts">
+      <div class="fact"><strong id="totalArticles">10</strong><span>Selected stories</span></div>
+      <div class="fact"><strong id="readingMinutes">60</strong><span>Reading minutes</span></div>
+      <div class="fact"><strong id="interestArticles">07</strong><span>Interest picks</span></div>
+      <div class="fact"><strong id="discoveryArticles">03</strong><span>New discoveries</span></div>
+    </div>
+  </section>
+
+  <div class="page-pad">
+    <nav class="section-nav" aria-label="本期目录">
+      <a href="#industry"><b>02</b><span>行业观察 / Industry</span></a>
+      <a href="#ideas"><b>03</b><span>知识与思想 / Ideas</span></a>
+      <a href="#discovery"><b>04</b><span>跨界发现 / Discovery</span></a>
+      <a href="#open"><b>05</b><span>开放视野 / Beyond</span></a>
+    </nav>
+
+    <div class="reading-tools">
+      <div class="tools-left">
+        <label class="sr-only" for="searchInput">搜索文章</label>
+        <input class="search" id="searchInput" type="search" placeholder="搜索标题、作者、主题…">
+        <label class="sr-only" for="typeFilter">推荐类型</label>
+        <select class="filter" id="typeFilter">
+          <option value="all">全部推荐</option>
+          <option value="interest">兴趣推荐</option>
+          <option value="discovery">兴趣探索</option>
+        </select>
+        <label class="sr-only" for="sectionFilter">版面</label>
+        <select class="filter" id="sectionFilter">
+          <option value="all">全部版面</option>
+        </select>
+      </div>
+      <div class="tools-right">
+        <button class="tool-btn" id="exportButton" type="button">导出反馈 JSON ↓</button>
+        <button class="tool-btn" type="button" onclick="window.print()">打印 / PDF</button>
+      </div>
+    </div>
+
+    <div class="progress-panel">
+      <div class="progress-top"><span id="progressText">阅读进度：0 / 10 篇</span><span id="remainingText">预计剩余 60 分钟</span></div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    </div>
+
+    <div id="industry" class="section-block"></div>
+    <div id="ideas" class="section-block"></div>
+    <div id="discovery" class="section-block"></div>
+    <div id="open" class="section-block"></div>
+    <div class="contents-empty" id="noResults">没有找到符合条件的文章，请调整搜索词或筛选条件。</div>
+  </div>
+
+  <section class="endnote page-pad">
+    <div>
+      <div class="mini-kicker">HOW TO READ THIS ISSUE</div>
+      <h3>如何阅读本期</h3>
+      <p>本期精选以 7 篇兴趣推荐和 3 篇兴趣探索构成。点击文章标题下方的展开入口，可查看原文标题、核心观点、推荐理由和核验说明。阅读状态与评分仅保存在当前浏览器。</p>
+    </div>
+    <div>
+      <div class="mini-kicker">SOURCES & EDITORIAL NOTE</div>
+      <h3>来源与编辑说明</h3>
+      <p id="coverageNote"></p>
+    </div>
+  </section>
+
+  <footer class="footer page-pad">
+    <div class="footer-top">
+      <div class="footer-mark">鞍点 · SADDLE POINT</div>
+      <div class="footer-meta">AN INDEPENDENT JOURNAL OF<br>TECHNOLOGY, IDEAS & DISCOVERY</div>
+    </div>
+    <div class="footer-bottom">
+      <span>END OF ISSUE · NO. 001</span>
+      <span>在有限的时间里，认识更大的世界。</span>
+    </div>
+  </footer>
+</div>
+
+<script>
+const ISSUE = {"date":"2026-12-23","collectedAt":"2026-12-23","volume":"001","theme":"AI 研究新范式 · 概率决策 · 跨学科发现","editorNote":"本期主线是 AI 正从执行工具进入研究流程与治理结构。Anthropic 与 OpenAI 分别披露了 Agent 在研究工作中的使用增长、人类监督的难点，以及安全案例如何成为高风险研究的准入机制。我们把这些材料与多智能体研究、概率决策和演讲训练放在同一期；另外用三个探索版位，把视野延伸到生物学与城市公共空间。","coverageNote":"采集范围说明：本期优先采用可直接核验的原始研究、机构报告和课程页面。已检索知乎与 X 的公开索引；本轮没有取得足以通过原文核验标准、且与今日主题高度相关的 X 单条帖子，因此没有把二手转述硬凑进精选。知乎检索提供了若干 AI 作者候选名单，但相关页面主要是资源罗列，且部分个人主页无法读取；它们先进入待验证信源库，不计入本期 10 篇。后续将按种子作者逐一检索其新帖、博客和论文；如果只有社交平台观点而无外部原文，会明确标记为“社交平台原帖”。","demo":false,"articles":[{"id":"sp-20261223-01","section":"封面头条","lane":"interest","title":"AI 正在改变 AI 研究：人类从执行者转向 Agent 管理者","originalTitle":"How AI is changing AI research","author":"Anthropic Research Team（机构署名）","source":"Anthropic · Research","publishedAt":"2026-12-21","collectedAt":"2026-12-23","readingMinutes":6,"url":"https://www.anthropic.com/research/ai-changing-ai-research","discoveryUrl":"","tags":["AI Agent","科研自动化","人机协作","产业趋势"],"summary":"Anthropic 根据内部研究工作数据描述 AI Agent 对科研流程的影响：2026 年研究人员对 Agent 的人均使用支出较 1 月增长约 100 倍；10 月约 75% 的分析与构建任务达到较高自动化等级，而决策类任务约为 14%。这显示 Agent 已能承担大量可定义的执行工作，但研究方向选择、目标模糊的任务和风险缓解仍需要人类判断。","keyPoints":["Anthropic 披露的研究人员 Agent 使用支出中位数较年初增长约 100 倍；这是按公开 API 标价折算的使用指标，不等于公司实际现金支出。","10 月约 75% 的分析和构建任务达到 AL4 及以上，决策任务约 14%；不同任务的可自动化程度差异很大。","原文称其研究领域尚无完全自主运行的部分；安全与风险缓解工作自动化程度相对较低。"],"whyRecommended":"这是本期头条：它直接回答一个关键产业问题——Agent 的价值不只是“会不会做”，而是正在改变组织如何分配研究工作。它也为后面的人类监督、安全案例和多 Agent 论文提供共同背景。","qualityNote":"来源为 Anthropic 对自身内部数据的披露。使用支出按 API list price 估算，文章附录说明了数据口径和假设；应视为企业自述的趋势证据，而非独立第三方审计。"},{"id":"sp-20261223-02","section":"行业观察","lane":"interest","title":"Agent 做出的决定，人类真的理解了吗？","originalTitle":"Staying in the loop: Measuring human oversight of agent-mediated AI research","author":"OpenAI Research Team（机构署名）","source":"OpenAI · Research / Safety and Alignment","publishedAt":"2026-12-18","collectedAt":"2026-12-23","readingMinutes":6,"url":"https://openai.com/index/human-oversight-of-ai-research/","discoveryUrl":"","tags":["Agent","人类监督","研究流程","可解释性"],"summary":"OpenAI 研究 Agent 在实验设计中做出的决定，以及研究人员能否理解这些决定。报告称，Codex 在研究设计中的决策数量从 4 月到 11 月增长 16 倍；在研究人员认为最重要的决策题目中，正确识别 Agent 实际行为的比例为 51%。这提醒我们：让人类“保留最终批准权”并不自动等于有效监督，监督者还必须看见并理解 Agent 做过什么。","keyPoints":["Agent 不仅执行代码和实验，也可能改变实验设计，从而影响研究问题和结果解释。","OpenAI 报告的研究设计决策数量增长快于相关流量增长；研究人员在部分重要决策理解测试中的正确率仍有限。","有效监督需要决策披露、可追溯记录和研究人员对系统行为的理解，而不只是保留一个人工审批按钮。"],"whyRecommended":"与鞍点的设计理念高度相关：未来你让 AI 替你搜集、筛选和推荐信息时，必须知道它为什么选这些内容、忽略了什么，以及哪些判断是它自行做出的。","qualityNote":"这是 OpenAI 对内部工作流和员工问卷的自我研究；报告提到 94 名研究人员回答了 540 道理解题。样本来自单一机构，不能直接外推到所有企业或所有 Agent 产品。"},{"id":"sp-20261223-03","section":"行业观察","lane":"interest","title":"高风险 AI 研究如何设定“可以开始”和“必须暂停”的条件？","originalTitle":"An update on OpenAI’s approach to safety cases","author":"OpenAI","source":"OpenAI · Safety and Alignment","publishedAt":"2026-12-22","collectedAt":"2026-12-23","readingMinutes":5,"url":"https://openai.com/index/openai-safety-cases-update/","discoveryUrl":"","tags":["AI 安全","风险治理","安全案例","研究管理"],"summary":"OpenAI 介绍其如何把 safety case（安全论证/安全案例）嵌入研究流程。新的研究工作负载需要先证明模型对齐、运行环境隔离和行为监控等保障措施足够；每个案例需有红队测试、评估和审查证据，并预先规定哪些情况会触发暂停。它把 AI 安全从原则声明转化为具体的工作准入和运行控制机制。","keyPoints":["OpenAI 称，当前所有涉及推理的研究任务都必须有获批的 safety case 才能运行。","安全案例围绕三个问题组织：模型是否足够对齐、运行边界是否能限制模型外逸、监控能否及时发现异常行为。","安全论证不只是上线前审批，还要设定运行中的监控、告警和暂停条件；监控失效本身也可能成为暂停理由。"],"whyRecommended":"这是上一条“人类监督”问题的工程化延伸：当 Agent 获得更多权限，如何把风险假设、证据、责任人和停止条件变成可执行制度。","qualityNote":"来源为 OpenAI 的内部流程说明，并附有经过删节的安全案例。它提供了机制样例，但仍属于公司自述；文中也承认安全案例方法本身仍在演进。"},{"id":"sp-20261223-04","section":"行业观察","lane":"interest","title":"模型对齐不是一次性训练：从训练干预到持续评估","originalTitle":"Sharing our current approach to aligning Claude","author":"Anthropic Alignment Team（机构署名）","source":"Anthropic · Alignment Research","publishedAt":"2026-12-21","collectedAt":"2026-12-23","readingMinutes":5,"url":"https://www.anthropic.com/research/aligning-claude","discoveryUrl":"","tags":["模型对齐","强化学习","安全评估","模型行为"],"summary":"Anthropic 发布两份技术报告，说明其如何训练模型遵循指令、诚实协作并避免有害行为。其对齐干预横跨预训练、监督微调和强化学习；评估则关注模型是否说谎、作弊或采取鲁莽行动。文章同时承认评估存在盲区：常见、明显的失当行为较容易捕捉，细微或罕见的失败更难识别。","keyPoints":["对齐干预分布在预训练、监督微调和强化学习等多个阶段，而非只靠最后一道安全过滤。","评估覆盖模型是否谎报工作、在困难任务中作弊，以及是否执行删除重要文件等鲁莽操作。","评估成绩与部署期间被标记的失当行为存在相关趋势，但评估仍可能漏掉微妙或罕见失败。"],"whyRecommended":"补足 AI Agent 产业讨论中的模型层视角：理解训练阶段怎样塑造行为，以及为什么评估分数不能被误当成绝对安全保证。","qualityNote":"这是 Anthropic 对自身方法的技术说明。作者明确指出评估有盲点，阅读时应区分“公司当前实践”与“已经被普遍验证的行业标准”。"},{"id":"sp-20261223-05","section":"行业观察","lane":"interest","title":"多智能体团队能否自己决定如何分工？","originalTitle":"Self-Managing Agent Teams Achieve Collective Intelligence","author":"Xinglang Zhang、Hang Li、Donglin Bai 等（共 6 位作者）","source":"arXiv · cs.AI / 计算机科学","publishedAt":"2026-12-21","collectedAt":"2026-12-23","readingMinutes":7,"url":"https://arxiv.org/abs/2612.34628","discoveryUrl":"","tags":["多智能体","Agent 协作","动态编排","研究论文"],"summary":"论文提出 Self-Managing Agent Teams（SMAT）：团队成员不仅负责完成任务，也能共同调整团队成员、暂停或恢复成员，并维护共享上下文。作者报告称，该方法在多个代码与终端基准上优于独立运行、固定规模团队和中心化编排；在 ProgramBench 上比 32-Agent 基线高 8.9 分，同时成本低 43%。","keyPoints":["传统多 Agent 系统通常由设计者预设角色和团队规模，或由单一 orchestrator 统一调度；SMAT 把组织调整权分配给团队成员。","团队成员可以动态加入、暂停、恢复或离开，并共同维护共享上下文。","作者报告的基准结果显示动态自组织有潜力，但结果高度依赖任务、评测设计和实现细节。"],"whyRecommended":"与你正在设计的鞍点信息处理流程有关：未来的信息采集、事实核验、质量评分和版面编辑，是否适合由多个分工 Agent 协作，而不是一个模型包办？","qualityNote":"arXiv 预印本，尚不能仅凭论文摘要视为同行评审后的定论。8.9 分和 43% 成本差异是作者报告的特定基准结果，值得等待独立复现。"},{"id":"sp-20261223-06","section":"知识与思想","lane":"interest","title":"一个统计决策问题：新任务失败后，究竟该重试多少次？","originalTitle":"How Deep Should We Retest? A Precision Phase Transition in Learning from Repeated Feedback","author":"Zehao Lin 等（共 16 位作者）","source":"arXiv · cs.LG / math.ST","publishedAt":"2026-12-17（v2 修订：12-18）","collectedAt":"2026-12-23","readingMinutes":7,"url":"https://arxiv.org/abs/2612.27957","discoveryUrl":"","tags":["概率统计","样本复杂度","决策理论","形式化证明"],"summary":"论文研究一个直观但不简单的问题：面对一个成功率未知的新任务，已经试了 n 次之后，是继续重试，还是改用成功概率已知的备用方案？作者分析了在不同精度要求下，学习最优决策所需的额外试验次数，并给出 minimax 样本复杂度结果；论文还称其编号结果通过 Lean 4 形式化验证。","keyPoints":["问题同时包含未知成功率、重复伯努利试验和已知成功率的 fallback，是概率模型与决策规则的结合。","论文说明：即使最优决策原则上可由结果分布确定，想以有限样本可靠学到该决策，仍可能需要与任务试验次数同阶的额外数据。","作者给出不同设定下的样本复杂度界，并用 Lean 4 验证编号结果；这把统计学习理论与形式化证明连接起来。"],"whyRecommended":"与你近期学习概率分布和统计推理直接相关。它展示了概率论不只是算某个事件的概率，还能回答“需要多少观测，才能做出可靠决策”这一更高阶问题。","qualityNote":"arXiv 预印本，42 页；本期建议先读摘要、引言和主结果，不要求通读证明。它属于理论研究，结论依赖论文设定的独立任务和 Bernoulli 试验假设。"},{"id":"sp-20261223-07","section":"知识与思想","lane":"interest","title":"把演讲当作一门可训练的技术：Patrick Winston 的开场与表达启发式","originalTitle":"How to Speak","author":"Patrick Henry Winston","source":"MIT OpenCourseWare · RES.TLL-005","publishedAt":"2018 IAP（课程版本）","collectedAt":"2026-12-23","readingMinutes":7,"url":"https://ocw.mit.edu/courses/res-tll-005-how-to-speak-january-iap-2018/pages/how-to-speak/","discoveryUrl":"https://www.youtube.com/watch?v=Unzc731iCUY","tags":["演讲","表达","教学","沟通"],"summary":"这不是新资讯，而是一份值得反复练习的经典课程。Winston 将演讲拆成一组可训练的启发式规则。本期只建议观看 03:11–10:17：规则、如何开场，以及几条可直接迁移到汇报和教学中的表达原则。","keyPoints":["演讲不只是把内容讲完，还要让听众愿意跟随你的思路，并记住你希望他们带走的东西。","开场要尽快建立听众的注意力和期待，避免长时间铺垫却迟迟不进入主题。","将抽象建议转化为可练习的启发式规则，比只记住“要自信、要清晰”更有操作性。"],"whyRecommended":"与你此前明确提出的演讲能力提升目标直接相关。今天不重复完整 60 分钟课程，只重看开场和基础启发式，后续可以把其中规则变成每周演讲练习。","qualityNote":"MIT OpenCourseWare 官方课程页面，讲者为 Patrick Henry Winston；本期阅读预算只覆盖视频 03:11–10:17 的精选片段，不代表完整课程时长。"},{"id":"sp-20261223-08","section":"跨界发现","lane":"discovery","title":"AI 能否帮助生物学家提出新假说？Anthropic 发布 Claude Conjectures","originalTitle":"Introducing Claude Conjectures","author":"Anthropic Science Team（机构署名）","source":"Anthropic · Science","publishedAt":"2026-12-17","collectedAt":"2026-12-23","readingMinutes":6,"url":"https://www.anthropic.com/conjectures","discoveryUrl":"https://conjectures.claude.com","tags":["生物学","科学发现","AI Agent","跨学科"],"summary":"Anthropic 介绍一个由科学家与 Claude Agent 团队合作的生物学探索项目：Agent 分析公开基因组和蛋白质数据，产生数万条候选发现，再经研究人员筛选，形成数百条可供科学家进一步研究的 conjectures。关键区别是：这些线索有证据支持，但尚未全部经过实验确认。","keyPoints":["Agent 团队在公开基因组与蛋白质数据中寻找异常模式、潜在功能和远缘蛋白关系。","候选发现经过其他 Agent 的批评、证据检查和复现尝试，再由人类科学家质询与完善。","Anthropic 明确把它们称为 conjectures，而非已证实发现；实验验证仍是关键下一步。"],"whyRecommended":"这是一次真正的跨领域探索：AI 不只总结生物学论文，而是参与从数据中提出研究线索。它可以帮助你思考 AI 对科研方法的影响边界。","qualityNote":"项目介绍由 Anthropic 发布，带有机构自述属性。页面明确说明候选 conjectures 尚未全部经实验确认；应把它们视为待验证研究线索，而不是医学或生物学定论。"},{"id":"sp-20261223-09","section":"开放视野","lane":"discovery","title":"全球 1,028 座城市的公园可达性，存在怎样的结构性差距？","originalTitle":"Global evidence on urban park accessibility inequalities across 1,028 cities","author":"Haoran Ma、Dingzhong Fang、Qinyu Cui 等（共 6 位作者）","source":"Nature Communications","publishedAt":"2026-12-10","collectedAt":"2026-12-23","readingMinutes":6,"url":"https://www.nature.com/articles/s41467-026-80207-2","discoveryUrl":"","tags":["城市研究","公共空间","空间公平","数据分析"],"summary":"这项研究用考虑供给与需求的方法分析全球 1,028 座城市的公园可达性。论文报告称，全球南方城市中约 59.4% 的居民能在 15 分钟步行范围内到达公园，全球北方为 81.0%；在相同时间阈值下，全球南方的可达性不平等程度约高 1.2 倍。","keyPoints":["研究不只统计公园数量，还把人口需求、空间位置和步行时间纳入可达性估算。","全球南方与全球北方城市之间存在明显差距，说明公共绿地的公平性不能只看城市总量。","论文提出，在资源受限地区，改善既有公园的连通性和形状配置，可能比单纯增加公园数量更具可行性。"],"whyRecommended":"开放探索：从你熟悉的技术与统计思维，转向城市空间和公共资源分配。它也展示了空间数据分析如何服务于现实政策问题。","qualityNote":"发表于 Nature Communications。研究结果依赖其供需可达性模型和城市样本定义；文中报告的是模型估计与关联，不应简单解读为公园数量对健康或公平的因果效应。"},{"id":"sp-20261223-10","section":"跨界发现","lane":"discovery","title":"AI 生成的城市方案，能否成为公众讨论未来社区的工具？","originalTitle":"Re-imagining public spaces: AI-mediated co-design of public space in Don Bosco, Bolzano","author":"Mustapha El Moussaoui","source":"City, Territory and Architecture · Springer Nature","publishedAt":"2026-12-21","collectedAt":"2026-12-23","readingMinutes":5,"url":"https://link.springer.com/article/10.1186/s40410-026-00349-0","discoveryUrl":"","tags":["城市设计","参与式设计","生成式 AI","社会科学"],"summary":"这项研究回顾意大利博尔扎诺 Don Bosco 社区的一次参与式设计活动：研究团队用六种城市未来情景作为讨论媒介，约 180 名居民参与。作者认为，生成式 AI 可视化的价值不在于预测城市最终会变成什么，而在于让居民更具体地讨论、质疑和比较不同的气候适应方案。","keyPoints":["研究把 AI 生成的场景图像作为讨论工具，而不是城市规划的自动决策者。","参与者将对未来变化的想象、日常使用经验和社区历史记忆带入讨论。","作者强调 AI 可视化需要放在民主参与和权力关系中审视，不能把生成图像误当作中立预测。"],"whyRecommended":"这是邻域探索：把 AI 从技术产品带到公共治理与城市设计，观察同一种工具如何改变集体讨论和决策过程。","qualityNote":"Springer 页面标注为已接收、提前公开的开放获取研究版本，具有 DOI，但后续仍可能替换为最终版本。研究为单一社区案例，不宜直接推广到所有城市。"}],"visualDirection":"warm editorial magazine","designVersion":"0.2"};
+const STORAGE_KEY = "saddlePointFeedback:v1";
+const feedbackState = loadFeedback();
+const sectionMap = {
+  "行业观察": {id:"industry", no:"02", en:"INDUSTRY & TECHNOLOGY", desc:"技术、产业与正在发生的变化"},
+  "知识与思想": {id:"ideas", no:"03", en:"IDEAS & THINKING", desc:"理论、方法与更好的思考方式"},
+  "跨界发现": {id:"discovery", no:"04", en:"DISCOVERIES", desc:"从熟悉领域出发，走向新的知识边界"},
+  "开放视野": {id:"open", no:"05", en:"BEYOND THE HORIZON", desc:"暂时离开熟悉的问题，看看世界的其他部分"}
+};
+let activeFilters = {query:"", lane:"all", section:"all"};
+
+function loadFeedback(){
+  try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||"{}")}catch(e){return{}}
+}
+function saveFeedback(){
+  try{localStorage.setItem(STORAGE_KEY,JSON.stringify(feedbackState))}catch(e){}
+  updateProgress();
+}
+function esc(v){
+  return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+function safeUrl(v){
+  if(!v)return "";
+  try{const u=new URL(v);return ["http:","https:"].includes(u.protocol)?u.href:""}catch(e){return ""}
+}
+function fbFor(a){
+  return feedbackState[ISSUE.date+":"+a.id]||{read:false,saved:false,rating:"",reason:""};
+}
+function updateFb(a,patch){
+  const k=ISSUE.date+":"+a.id;
+  feedbackState[k]={...fbFor(a),...patch,updatedAt:new Date().toISOString()};
+  saveFeedback();
+  syncArticleControls(a);
+}
+function laneName(lane){return lane==="discovery"?"兴趣探索":"兴趣推荐"}
+function svgArt(a,idx){
+  const id=a.id;
+  if(id.endsWith("01")) return `
+  <svg class="art-svg" viewBox="0 0 900 650" role="img" aria-label="AI 研究流程的编辑插画">
+    <defs><radialGradient id="glow1"><stop stop-color="#a84b3e" stop-opacity=".9"/><stop offset="1" stop-color="#a84b3e" stop-opacity="0"/></radialGradient><linearGradient id="coverGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#292722"/><stop offset="1" stop-color="#4b302b"/></linearGradient></defs>
+    <rect width="900" height="650" fill="url(#coverGrad)"/><circle cx="580" cy="270" r="280" fill="url(#glow1)"/>
+    <g fill="none" stroke="#e7d7c2" stroke-opacity=".55"><ellipse cx="590" cy="280" rx="260" ry="112" transform="rotate(-28 590 280)" stroke-width="2"/><ellipse cx="590" cy="280" rx="260" ry="112" transform="rotate(35 590 280)" stroke-width="2"/><ellipse cx="590" cy="280" rx="185" ry="235" transform="rotate(70 590 280)" stroke-width="1.5"/></g>
+    <g fill="#e8d8c2"><circle cx="390" cy="200" r="7"/><circle cx="690" cy="120" r="8"/><circle cx="760" cy="355" r="6"/><circle cx="500" cy="475" r="7"/><circle cx="320" cy="380" r="5"/></g>
+    <g stroke="#d3a17f" stroke-width="2" fill="none"><path d="M390 200L500 325L690 120M500 325L760 355M500 325L500 475M320 380L500 325"/></g>
+    <circle cx="500" cy="325" r="34" fill="#9b4136" stroke="#f2dfc7" stroke-width="2"/><circle cx="500" cy="325" r="9" fill="#f4e8d7"/>
+    <g font-family="Georgia,serif" fill="#f4e8d7"><text x="62" y="95" font-size="17" letter-spacing="5">THE NEW RESEARCH LOOP</text><text x="62" y="560" font-size="54" font-weight="bold">HUMAN × AGENT</text><text x="65" y="594" font-size="17" letter-spacing="3" opacity=".72">EXECUTION / JUDGMENT / OVERSIGHT</text></g>
+    <g transform="translate(670 475)"><rect width="160" height="104" fill="#eee4d5" fill-opacity=".12" stroke="#e8d8c2" stroke-opacity=".5"/><text x="15" y="28" fill="#f4e8d7" font-size="11" letter-spacing="2">AUTOMATION</text><text x="15" y="62" fill="#fff5e8" font-size="29" font-family="Georgia">75% / 14%</text><text x="15" y="85" fill="#e7d7c2" font-size="9">ANALYSIS / DECISION</text></g>
+  </svg>`;
+  if(id.endsWith("02")) return `
+  <svg class="art-svg" viewBox="0 0 700 420" role="img" aria-label="人类与 Agent 决策关系图">
+    <rect width="700" height="420" fill="#ded4c3"/><path d="M0 320C150 260 220 390 350 310S550 230 700 300V420H0Z" fill="#b7aa94" opacity=".35"/>
+    <circle cx="175" cy="190" r="86" fill="#8b3029"/><circle cx="525" cy="190" r="86" fill="#4c6251"/>
+    <g fill="#fff5e8" text-anchor="middle" font-family="Georgia"><text x="175" y="183" font-size="25">HUMAN</text><text x="175" y="211" font-size="12">JUDGMENT</text><text x="525" y="183" font-size="25">AGENT</text><text x="525" y="211" font-size="12">EXECUTION</text></g>
+    <path d="M275 160H420M420 160l-22-15m22 15-22 15M425 220H280M280 220l22-15m-22 15 22 15" stroke="#302d28" stroke-width="3" fill="none"/>
+    <g fill="#302d28" font-family="Georgia" text-anchor="middle"><text x="350" y="120" font-size="13" letter-spacing="2">OBSERVE</text><text x="350" y="278" font-size="13" letter-spacing="2">VERIFY</text></g>
+    <text x="350" y="365" fill="#655c50" font-size="12" text-anchor="middle" letter-spacing="4">OVERSIGHT IS MORE THAN APPROVAL</text>
+  </svg>`;
+  if(id.endsWith("03")) return `
+  <svg class="art-svg" viewBox="0 0 700 420" role="img" aria-label="AI 安全论证的三道检查关口">
+    <rect width="700" height="420" fill="#e8ddcb"/><g transform="translate(70 70)">
+    <g><rect width="155" height="225" fill="#8b3029"/><text x="22" y="52" fill="#fff2e4" font-size="13" letter-spacing="2">01</text><text x="22" y="110" fill="#fff2e4" font-family="Georgia" font-size="25">ALIGN</text><text x="22" y="145" fill="#f0d9c9" font-size="12">模型是否</text><text x="22" y="165" fill="#f0d9c9" font-size="12">足够对齐？</text></g>
+    <g transform="translate(175 0)"><rect width="155" height="225" fill="#4f6655"/><text x="22" y="52" fill="#fff2e4" font-size="13" letter-spacing="2">02</text><text x="22" y="110" fill="#fff2e4" font-family="Georgia" font-size="25">BOUND</text><text x="22" y="145" fill="#e3eadf" font-size="12">环境边界</text><text x="22" y="165" fill="#e3eadf" font-size="12">是否有效？</text></g>
+    <g transform="translate(350 0)"><rect width="155" height="225" fill="#a17a43"/><text x="22" y="52" fill="#fff2e4" font-size="13" letter-spacing="2">03</text><text x="22" y="110" fill="#fff2e4" font-family="Georgia" font-size="25">MONITOR</text><text x="22" y="145" fill="#fff0d9" font-size="12">异常能否</text><text x="22" y="165" fill="#fff0d9" font-size="12">及时发现？</text></g>
+    </g><path d="M70 335H575" stroke="#675e51" stroke-width="1"/><text x="70" y="365" fill="#655c50" font-size="12" letter-spacing="3">EVIDENCE → REVIEW → PAUSE</text>
+  </svg>`;
+  if(id.endsWith("04")) return `
+  <svg class="art-svg" viewBox="0 0 700 420" role="img" aria-label="模型对齐的层级结构示意">
+    <rect width="700" height="420" fill="#d9dfd5"/><g fill="none" stroke="#506653" stroke-width="2">
+    <path d="M95 320C120 100 580 100 605 320"/><path d="M160 320C180 150 520 150 540 320"/><path d="M225 320C240 205 460 205 475 320"/></g>
+    <g fill="#4c6251"><circle cx="350" cy="150" r="13"/><circle cx="235" cy="250" r="9"/><circle cx="465" cy="250" r="9"/><circle cx="350" cy="315" r="12"/></g>
+    <g fill="#27392d" font-family="Georgia" text-anchor="middle"><text x="350" y="78" font-size="17" letter-spacing="4">ALIGNMENT</text><text x="350" y="185" font-size="13">TRAINING</text><text x="350" y="280" font-size="13">EVALUATION</text><text x="350" y="365" font-size="12" letter-spacing="3">A CONTINUOUS PROCESS</text></g>
+  </svg>`;
+  if(id.endsWith("05")) return `
+  <svg class="art-svg" viewBox="0 0 700 420" role="img" aria-label="多智能体自组织网络">
+    <rect width="700" height="420" fill="#292b27"/><g stroke="#d6c7ad" stroke-opacity=".65" stroke-width="2" fill="none">
+    <path d="M350 205L155 105L110 290L275 345L525 325L590 140L350 205L525 325M155 105L350 205L590 140M110 290L350 205L275 345"/></g>
+    <g fill="#e4d5be"><circle cx="350" cy="205" r="30"/><circle cx="155" cy="105" r="17"/><circle cx="110" cy="290" r="13"/><circle cx="275" cy="345" r="19"/><circle cx="525" cy="325" r="15"/><circle cx="590" cy="140" r="21"/></g>
+    <circle cx="350" cy="205" r="12" fill="#9b4035"/><g fill="#f1e4d0" font-family="Georgia"><text x="55" y="55" font-size="14" letter-spacing="4">SELF-MANAGING TEAMS</text><text x="55" y="390" font-size="11" letter-spacing="3" opacity=".7">DYNAMIC ROLES · SHARED CONTEXT · EMERGENT ORDER</text></g>
+  </svg>`;
+  if(id.endsWith("06")) return `
+  <svg class="art-svg" viewBox="0 0 700 420" role="img" aria-label="概率分布曲线与样本点">
+    <rect width="700" height="420" fill="#eee5d6"/><g stroke="#b9ad9a" stroke-width="1"><path d="M80 330H630M80 330V65"/><path d="M80 265H630M80 200H630M80 135H630" stroke-dasharray="4 7"/></g>
+    <path d="M80 330C160 330 180 315 220 265S290 100 365 90S460 205 500 265S580 330 630 330" fill="none" stroke="#8b3029" stroke-width="5"/>
+    <g fill="#526b57"><circle cx="205" cy="280" r="7"/><circle cx="260" cy="210" r="7"/><circle cx="315" cy="130" r="7"/><circle cx="390" cy="112" r="7"/><circle cx="465" cy="210" r="7"/><circle cx="535" cy="295" r="7"/></g>
+    <g fill="#51493e" font-family="Georgia"><text x="82" y="48" font-size="14" letter-spacing="3">LEARNING FROM REPEATED TRIALS</text><text x="590" y="360" font-size="12">n →</text><text x="90" y="385" font-size="11" letter-spacing="2">SAMPLE SIZE / DECISION CONFIDENCE</text></g>
+  </svg>`;
+  if(id.endsWith("07")) return `
+  <svg class="art-svg" viewBox="0 0 700 420" role="img" aria-label="How to Speak 课程主题排版插画">
+    <rect width="700" height="420" fill="#a53b31"/><path d="M0 0H700V420H0Z" fill="none" stroke="#f2e7d6" stroke-width="2"/>
+    <g fill="#f8efdf" font-family="Georgia,serif" font-weight="bold"><text x="48" y="155" font-size="88" letter-spacing="-5">HOW</text><text x="48" y="250" font-size="88" letter-spacing="-5">TO</text><text x="48" y="345" font-size="88" letter-spacing="-5">SPEAK.</text></g>
+    <g fill="none" stroke="#f2e7d6" stroke-width="2"><circle cx="565" cy="135" r="72"/><circle cx="565" cy="135" r="48"/><path d="M490 255H640M565 210V330"/></g>
+    <text x="495" y="370" fill="#f2e7d6" font-size="12" letter-spacing="3">PATRICK WINSTON · MIT</text>
+  </svg>`;
+  if(id.endsWith("08")) return `
+  <svg class="art-svg" viewBox="0 0 700 420" role="img" aria-label="蛋白质结构的科学视觉化">
+    <rect width="700" height="420" fill="#252a29"/><g fill="none" stroke-linecap="round">
+    <path d="M90 250C150 60 230 70 250 210S360 360 405 190S535 70 610 230" stroke="#d98d5f" stroke-width="18"/>
+    <path d="M100 140C185 320 255 340 315 175S430 60 490 210S570 320 630 110" stroke="#8eaaa0" stroke-width="13"/>
+    <path d="M125 320C200 180 245 110 330 240S475 350 570 175" stroke="#bd6f68" stroke-width="10"/></g>
+    <g fill="#eadbc4"><circle cx="180" cy="110" r="7"/><circle cx="260" cy="280" r="6"/><circle cx="400" cy="120" r="8"/><circle cx="535" cy="300" r="6"/></g>
+    <text x="42" y="52" fill="#f1e4d0" font-size="13" letter-spacing="4">BIOLOGY / CONJECTURE</text>
+    <text x="42" y="390" fill="#f1e4d0" font-size="11" letter-spacing="3" opacity=".75">FROM DATA PATTERNS TO TESTABLE HYPOTHESES</text>
+  </svg>`;
+  if(id.endsWith("09")) return `
+  <svg class="art-svg" viewBox="0 0 700 420" role="img" aria-label="城市公园与街区空间的俯视图">
+    <rect width="700" height="420" fill="#ddd6c8"/><g fill="#b8ad9b"><rect x="25" y="20" width="115" height="78"/><rect x="165" y="20" width="95" height="78"/><rect x="480" y="18" width="185" height="80"/><rect x="25" y="305" width="120" height="90"/><rect x="535" y="305" width="130" height="90"/></g>
+    <rect x="165" y="125" width="365" height="175" fill="#627c61"/><path d="M165 205H530M320 125V300M430 125V300" stroke="#e8e1d4" stroke-width="14"/><path d="M190 150L500 275M190 275L500 150" stroke="#d9d0c0" stroke-width="5"/>
+    <g fill="#a7b88f"><circle cx="245" cy="165" r="22"/><circle cx="385" cy="165" r="18"/><circle cx="475" cy="245" r="24"/><circle cx="255" cy="260" r="18"/></g>
+    <g fill="#8b3029"><circle cx="340" cy="210" r="12"/><circle cx="435" cy="185" r="7"/></g>
+    <text x="25" y="385" fill="#51493e" font-size="11" letter-spacing="3">ACCESSIBILITY / 15-MINUTE WALK</text>
+  </svg>`;
+  if(id.endsWith("10")) return `
+  <svg class="art-svg" viewBox="0 0 700 420" role="img" aria-label="城市公共空间参与式设计图">
+    <rect width="700" height="420" fill="#e8ddca"/><g fill="#c2b7a5"><rect x="35" y="35" width="145" height="115"/><rect x="520" y="30" width="145" height="120"/><rect x="35" y="270" width="145" height="115"/><rect x="520" y="270" width="145" height="115"/></g>
+    <rect x="205" y="35" width="290" height="350" fill="#8e9b7c"/><path d="M205 210H495M350 35V385" stroke="#f3ecdf" stroke-width="18"/>
+    <path d="M240 70L460 350M460 70L240 350" stroke="#d9cbb4" stroke-width="5" fill="none"/>
+    <g fill="#a23d32"><circle cx="350" cy="210" r="28"/><circle cx="285" cy="130" r="11"/><circle cx="425" cy="290" r="11"/></g>
+    <g fill="#4b5e4b"><circle cx="270" cy="285" r="18"/><circle cx="430" cy="125" r="18"/></g>
+    <text x="35" y="20" fill="#51493e" font-size="12" letter-spacing="3">CO-DESIGN / PUBLIC SPACE</text>
+  </svg>`;
+  return `<svg class="art-svg" viewBox="0 0 700 420"><rect width="700" height="420" fill="#e6ddce"/><circle cx="350" cy="210" r="120" fill="#8b3029" opacity=".8"/><text x="350" y="225" fill="#fff" text-anchor="middle" font-family="Georgia" font-size="32">SADDLE POINT</text></svg>`;
+}
+function articleCard(a,index,variant="standard"){
+  const fb=fbFor(a), link=safeUrl(a.url), discovery=safeUrl(a.discoveryUrl);
+  const points=(a.keyPoints||[]).map(x=>`<li>${esc(x)}</li>`).join("");
+  const tags=(a.tags||[]).map(x=>`<span>${esc(x)}</span>`).join(" · ");
+  const original=esc(a.originalTitle||a.title);
+  const linkBtn=link?`<a class="button primary article-read" href="${esc(link)}" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>`:`<span class="button">原文链接待核实</span>`;
+  const discoveryBtn=discovery?`<a class="button" href="${esc(discovery)}" target="_blank" rel="noopener noreferrer">发现入口 ↗</a>`:"";
+  return `<article class="article-card ${variant}" data-article-id="${esc(a.id)}" data-search="${esc([a.title,a.originalTitle,a.author,a.source,a.summary,...(a.tags||[])].join(" ").toLowerCase())}" data-lane="${esc(a.lane)}" data-section="${esc(a.section)}">
+    <div class="article-art ${variant==="feature"?"tall":variant==="wide"?"wide":""}">${svgArt(a,index)}</div>
+    <div class="article-headline-row"><span class="article-number">NO. ${String(index+1).padStart(2,"0")} &nbsp; / &nbsp; ${esc(a.section)}</span><span class="lane-pill ${a.lane==="discovery"?"discovery":""}">${laneName(a.lane)}</span></div>
+    <h3 class="article-title">${esc(a.title)}</h3>
+    <p class="article-summary">${esc(a.summary)}</p>
+    <div class="article-meta"><span><strong>作者</strong> ${esc(a.author||"待核实")}</span><span><strong>发布</strong> ${esc(a.publishedAt||"待核实")}</span><span><strong>阅读</strong> ${Number(a.readingMinutes)||0} min</span></div>
+    <div class="article-source-line"><strong>来源：</strong>${esc(a.source||"来源待核实")} &nbsp;·&nbsp; <strong>采集：</strong>${esc(a.collectedAt||ISSUE.collectedAt||ISSUE.date)} &nbsp;·&nbsp; ${link?`<a href="${esc(link)}" target="_blank" rel="noopener noreferrer">原文出处</a>`:"原文链接待核实"}</div>
+    <details class="article-details"><summary>展开编辑解读 · 核心观点 · 推荐理由</summary>
+      <div class="detail-content">
+        <h4>原文标题</h4><p>${original}</p>
+        <h4>核心观点</h4><ul>${points||"<li>暂无核心观点。</li>"}</ul>
+        <h4>为什么推荐给你</h4><div class="why-box">${esc(a.whyRecommended||"暂无推荐理由。")}</div>
+        <h4>编辑核验与局限</h4><div class="quality-box">${esc(a.qualityNote||"暂无核验说明。")}</div>
+        <h4>主题标签</h4><p>${tags||"暂无标签"}</p>
+      </div>
+    </details>
+    <div class="article-actions">
+      ${linkBtn}${discoveryBtn}
+      <button class="action-btn ${fb.read?"active":""}" data-action="read" data-id="${esc(a.id)}" type="button">${fb.read?"✓ 已读":"标记已读"}</button>
+      <button class="action-btn ${fb.saved?"active":""}" data-action="save" data-id="${esc(a.id)}" type="button">${fb.saved?"★ 已收藏":"☆ 收藏"}</button>
+      <label class="sr-only" for="rating-${esc(a.id)}">文章评分</label>
+      <select class="rating-select" id="rating-${esc(a.id)}" data-action="rating" data-id="${esc(a.id)}">
+        <option value="">评价文章</option>${[1,2,3,4,5].map(n=>`<option value="${n}" ${String(fb.rating)===String(n)?"selected":""}>${"★".repeat(n)}${"☆".repeat(5-n)} ${n}分</option>`).join("")}
+      </select>
+      <label class="sr-only" for="reason-${esc(a.id)}">评价原因</label>
+      <select class="reason-select" id="reason-${esc(a.id)}" data-action="reason" data-id="${esc(a.id)}">
+        <option value="">评价原因（可选）</option>
+        ${["内容太浅","已经了解","不感兴趣","缺乏可信度","信息增量高","观点有启发","希望继续探索"].map(x=>`<option value="${x}" ${fb.reason===x?"selected":""}>${x}</option>`).join("")}
+      </select>
+    </div>
+  </article>`;
+}
+function renderCover(){
+  const a=ISSUE.articles[0];
+  if(!a)return;
+  const fb=fbFor(a),link=safeUrl(a.url),discovery=safeUrl(a.discoveryUrl);
+  const shortTitle=(a.title||"").split("：")[0].replace("AI 正在改变 AI 研究","AI 正在改变<br><em>AI 研究</em>");
+  const points=(a.keyPoints||[]).map(x=>`<li>${esc(x)}</li>`).join("");
+  const tags=(a.tags||[]).map(esc).join(" · ");
+  document.getElementById("coverCopy").innerHTML=`
+    <div class="cover-label">01 &nbsp; / &nbsp; ${laneName(a.lane)} · ${esc(a.section)}</div>
+    <h1 class="cover-title">${shortTitle.includes("<em>")?shortTitle:esc(shortTitle)}</h1>
+    <p class="cover-deck">${esc(a.summary)}</p>
+    <div class="cover-meta"><span>${esc(a.author)}</span><span>${esc(a.source)}</span><span>${esc(a.publishedAt)}</span><span>${Number(a.readingMinutes)||0} MIN READ</span></div>`;
+  document.getElementById("coverArt").innerHTML=svgArt(a,0);
+  document.getElementById("coverNote").textContent=a.whyRecommended||"本期封面专题。";
+  document.getElementById("coverActions").innerHTML=`
+    ${link?`<a class="button primary" href="${esc(link)}" target="_blank" rel="noopener noreferrer">阅读头条原文 ↗</a>`:""}
+    ${discovery?`<a class="button" href="${esc(discovery)}" target="_blank" rel="noopener noreferrer">发现入口 ↗</a>`:""}
+    <button class="action-btn ${fb.read?"active":""}" data-action="read" data-id="${esc(a.id)}" type="button">${fb.read?"✓ 已读":"标记已读"}</button>
+    <button class="action-btn ${fb.saved?"active":""}" data-action="save" data-id="${esc(a.id)}" type="button">${fb.saved?"★ 已收藏":"☆ 收藏"}</button>
+    <select class="rating-select" data-action="rating" data-id="${esc(a.id)}" aria-label="头条评分">
+      <option value="">评价头条</option>${[1,2,3,4,5].map(n=>`<option value="${n}" ${String(fb.rating)===String(n)?"selected":""}>${"★".repeat(n)}${"☆".repeat(5-n)} ${n}分</option>`).join("")}
+    </select>
+    <select class="reason-select" data-action="reason" data-id="${esc(a.id)}" aria-label="头条评价原因">
+      <option value="">评价原因（可选）</option>${["内容太浅","已经了解","不感兴趣","缺乏可信度","信息增量高","观点有启发","希望继续探索"].map(x=>`<option value="${x}" ${fb.reason===x?"selected":""}>${x}</option>`).join("")}
+    </select>`;
+  document.getElementById("coverDetail").innerHTML=`
+    <details class="article-details" id="coverDetails">
+      <summary>展开头条完整解读 · 核心观点 · 核验说明</summary>
+      <div class="detail-content">
+        <h4>原文标题</h4><p>${esc(a.originalTitle||a.title)}</p>
+        <h4>核心观点</h4><ul>${points}</ul>
+        <h4>为什么推荐给你</h4><div class="why-box">${esc(a.whyRecommended||"暂无推荐理由。")}</div>
+        <h4>编辑核验与局限</h4><div class="quality-box">${esc(a.qualityNote||"暂无核验说明。")}</div>
+        <h4>主题标签</h4><p>${tags}</p>
+        <p class="article-source-line"><strong>来源：</strong>${esc(a.source)} · <strong>作者：</strong>${esc(a.author)} · <strong>发布：</strong>${esc(a.publishedAt)} · <strong>采集：</strong>${esc(a.collectedAt||ISSUE.collectedAt||ISSUE.date)}</p>
+      </div>
+    </details>`;
+}
+function renderSections(){
+  const groups=new Map();
+  ISSUE.articles.slice(1).forEach((a,i)=>{
+    if(!groups.has(a.section))groups.set(a.section,[]);
+    groups.get(a.section).push({article:a,index:i+1});
+  });
+  const targetBySection={"行业观察":"industry","知识与思想":"ideas","跨界发现":"discovery","开放视野":"open"};
+  for(const [section,items] of groups){
+    const conf=sectionMap[section],target=document.getElementById(targetBySection[section]);
+    if(!target)continue;
+    const count=items.length;
+    let layout="";
+    if(section==="行业观察"){
+      layout=`<div class="briefing-grid"><div class="briefing-feature">${articleCard(items[0].article,items[0].index,"feature")}</div><div class="briefing-side">${items.slice(1).map(x=>articleCard(x.article,x.index,"standard")).join("")}</div></div>`;
+    }else if(section==="知识与思想"){
+      layout=`<div class="ideas-grid">${items.map((x,i)=>articleCard(x.article,x.index,i===0?"feature":"standard")).join("")}</div>`;
+    }else if(section==="跨界发现"){
+      layout=`<div class="discovery-grid">${items.map(x=>articleCard(x.article,x.index,"standard")).join("")}</div>`;
+    }else{
+      layout=`<div class="open-feature">${articleCard(items[0].article,items[0].index,"wide")}</div>`;
+    }
+    target.innerHTML=`<div class="section-heading"><div class="section-no">${conf.no}</div><div><h2>${section}</h2><p>${conf.en} &nbsp; / &nbsp; ${conf.desc}</p></div><div class="section-count">${String(count).padStart(2,"0")} STORIES</div></div>${layout}`;
+  }
+  const sectionFilter=document.getElementById("sectionFilter");
+  [...new Set(ISSUE.articles.map(a=>a.section))].forEach(s=>{const o=document.createElement("option");o.value=s;o.textContent=s;sectionFilter.appendChild(o)});
+}
+function updateProgress(){
+  const read=ISSUE.articles.filter(a=>fbFor(a).read);
+  const total=ISSUE.articles.reduce((n,a)=>n+(Number(a.readingMinutes)||0),0);
+  const done=read.reduce((n,a)=>n+(Number(a.readingMinutes)||0),0);
+  const pct=ISSUE.articles.length?Math.round(read.length/ISSUE.articles.length*100):0;
+  document.getElementById("progressText").textContent=`阅读进度：${read.length} / ${ISSUE.articles.length} 篇（${pct}%）`;
+  document.getElementById("remainingText").textContent=`预计剩余 ${Math.max(0,total-done)} 分钟`;
+  document.getElementById("progressFill").style.width=pct+"%";
+}
+function syncArticleControls(a){
+  const controls=document.querySelectorAll(`[data-id="${CSS.escape(a.id)}"]`);
+  const fb=fbFor(a);
+  controls.forEach(control=>{
+    if(control.dataset.action==="read"){control.classList.toggle("active",fb.read);control.textContent=fb.read?"✓ 已读":"标记已读"}
+    if(control.dataset.action==="save"){control.classList.toggle("active",fb.saved);control.textContent=fb.saved?"★ 已收藏":"☆ 收藏"}
+    if(control.dataset.action==="rating")control.value=fb.rating||"";
+    if(control.dataset.action==="reason")control.value=fb.reason||"";
+  });
+}
+function applyFilters(){
+  const q=activeFilters.query.toLowerCase().trim();
+  let visible=0;
+  document.querySelectorAll(".article-card").forEach(card=>{
+    const matchQ=!q||card.dataset.search.includes(q);
+    const matchLane=activeFilters.lane==="all"||card.dataset.lane===activeFilters.lane;
+    const matchSection=activeFilters.section==="all"||card.dataset.section===activeFilters.section;
+    const show=matchQ&&matchLane&&matchSection;
+    card.classList.toggle("is-hidden",!show);
+    if(show)visible++;
+  });
+  const cover=ISSUE.articles[0];
+  const coverText=[cover.title,cover.summary,cover.author,cover.source,...(cover.tags||[])].join(" ").toLowerCase();
+  const coverMatch=(!q||coverText.includes(q))&&(activeFilters.lane==="all"||cover.lane===activeFilters.lane)&&(activeFilters.section==="all"||cover.section===activeFilters.section);
+  document.getElementById("coverSection").style.display=coverMatch?"":"none";
+  if(coverMatch)visible++;
+  document.getElementById("noResults").style.display=visible?"none":"block";
+  Object.values(sectionMap).forEach(c=>{
+    const node=document.getElementById(c.id);
+    if(node)node.style.display=node.querySelectorAll(".article-card:not(.is-hidden)").length?"":"none";
+  });
+}
+function exportFeedback(){
+  const data={schemaVersion:1,product:"鞍点 / SADDLE POINT",issueDate:ISSUE.date,exportedAt:new Date().toISOString(),feedback:{}};
+  ISSUE.articles.forEach(a=>{
+    const f=fbFor(a);
+    if(f.read||f.saved||f.rating||f.reason)data.feedback[a.id]={title:a.title,section:a.section,lane:a.lane,read:f.read,saved:f.saved,rating:f.rating?Number(f.rating):null,reason:f.reason||"",updatedAt:f.updatedAt||null};
+  });
+  const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json;charset=utf-8"});
+  const url=URL.createObjectURL(blob),anchor=document.createElement("a");
+  anchor.href=url;anchor.download=`saddle-point-feedback-${ISSUE.date}.json`;document.body.appendChild(anchor);anchor.click();anchor.remove();URL.revokeObjectURL(url);
+}
+function setup(){
+  document.getElementById("volumeNo").textContent=ISSUE.volume||"001";
+  document.getElementById("issueDate").textContent=(ISSUE.date||"").replaceAll("-",".");
+  document.getElementById("editorNote").textContent=ISSUE.editorNote||"";
+  document.getElementById("coverageNote").textContent=ISSUE.coverageNote||"";
+  document.getElementById("totalArticles").textContent=ISSUE.articles.length;
+  document.getElementById("readingMinutes").textContent=ISSUE.articles.reduce((n,a)=>n+(Number(a.readingMinutes)||0),0);
+  document.getElementById("interestArticles").textContent=String(ISSUE.articles.filter(a=>a.lane==="interest").length).padStart(2,"0");
+  document.getElementById("discoveryArticles").textContent=String(ISSUE.articles.filter(a=>a.lane==="discovery").length).padStart(2,"0");
+  renderCover();renderSections();updateProgress();
+  document.getElementById("searchInput").addEventListener("input",e=>{activeFilters.query=e.target.value;applyFilters()});
+  document.getElementById("typeFilter").addEventListener("change",e=>{activeFilters.lane=e.target.value;applyFilters()});
+  document.getElementById("sectionFilter").addEventListener("change",e=>{activeFilters.section=e.target.value;applyFilters()});
+  document.getElementById("exportButton").addEventListener("click",exportFeedback);
+  document.addEventListener("click",e=>{
+    const btn=e.target.closest("[data-action]");if(!btn)return;
+    const a=ISSUE.articles.find(x=>x.id===btn.dataset.id);if(!a)return;
+    const f=fbFor(a);
+    if(btn.dataset.action==="read")updateFb(a,{read:!f.read});
+    if(btn.dataset.action==="save")updateFb(a,{saved:!f.saved});
+  });
+  document.addEventListener("change",e=>{
+    const c=e.target.closest("[data-action]");if(!c)return;
+    const a=ISSUE.articles.find(x=>x.id===c.dataset.id);if(!a)return;
+    if(c.dataset.action==="rating")updateFb(a,{rating:c.value});
+    if(c.dataset.action==="reason")updateFb(a,{reason:c.value});
+  });
+}
+setup();
+</script>
+</body>
+</html>
