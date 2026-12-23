@@ -274,6 +274,72 @@ button{cursor:pointer}
 }
 @media print{.top-action-bar{display:none!important}}
 
+
+/* v0.4.1 — Expanded editorial content is a single continuous reading column. */
+.editorial-reading{
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:stretch !important;
+  gap:22px !important;
+  width:min(100%, 1080px) !important;
+  margin:12px auto 4px !important;
+  padding:12px 0 4px !important;
+}
+.editorial-reading > section,
+.editorial-reading > .source-verification{
+  display:block !important;
+  width:100% !important;
+  min-width:0 !important;
+  grid-column:auto !important;
+  box-sizing:border-box !important;
+}
+.editorial-lead{
+  padding:18px 22px !important;
+  margin:0 !important;
+}
+.editorial-background,
+.editorial-deep-dive,
+.reading-guide{
+  margin:0 !important;
+}
+.editorial-background p,
+.editorial-deep-dive p,
+.reading-guide p{
+  max-width:none !important;
+}
+.editorial-deep-dive{
+  padding-top:2px;
+}
+.editorial-deep-dive > h4,
+.editorial-background > h4,
+.reading-guide > h4{
+  margin:0 0 10px !important;
+}
+.editorial-deep-dive .deep-dive-item{
+  padding:0 0 16px;
+  margin:0 0 16px;
+}
+.editorial-deep-dive .deep-dive-item:last-child{
+  padding-bottom:0;
+  margin-bottom:0;
+}
+.reading-guide{
+  padding:16px 18px !important;
+}
+.source-verification{
+  padding:13px 0 0 !important;
+  margin:0 !important;
+}
+@media(max-width:760px){
+  .editorial-reading{
+    width:100% !important;
+    gap:18px !important;
+    padding:10px 0 2px !important;
+  }
+  .editorial-lead{padding:14px 15px !important}
+  .reading-guide{padding:13px 14px !important}
+}
+
 </style>
 </head>
 <body>
